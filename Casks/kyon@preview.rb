@@ -1,11 +1,11 @@
 cask "kyon@preview" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.50"
-  sha256 arm:   "1507cda97a6d398c1a83618f3c337f25324024c4655c4c83130c859eff39b29c",
-         intel: "fc13c0279f780a3b9087b9910fe8369eaf422f3e522ad282d632367f171be383"
+  version "0.2.51"
+  sha256 arm:   "ed9c974bf70cd47c12e17433a3243f9a332187b4485d19863ac0ef6494b67c50",
+         intel: "8233dcfac7cf246216f63cbdc42a54b17ebdba4f3396a747db8453ea0f7fde12"
 
-  url "https://github.com/kyon-sh/kyon/releases/download/kyon-v0.2.50/Kyon-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/kyon-sh/kyon/releases/download/kyon-v0.2.51/Kyon-#{version}-macos-#{arch}.dmg"
   name "Kyon Preview"
   desc "Terminal with blocks, kept sessions and an agent beside every shell"
   homepage "https://kyon.sh"
